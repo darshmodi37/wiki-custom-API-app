@@ -1,0 +1,6 @@
+@WikiBackend.Api_HostAddress = http://localhost:5063
+
+GET {{WikiBackend.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,30 @@
+## .NET
+obj/
+bin/
+*.user
+*.suo
+.vs/
+.vscode/settings.json
+*.db
+*.db-shm
+*.db-wal
+
+## Rider
+.idea/
+
+## OS
+.DS_Store
+Thumbs.db
+
+## Build output & tooling artifacts
+.polaira/
+*.nupkg
+publish/
+
+## Secrets & environment
+appsettings.local.json
+appsettings.*.local.json
+secrets.json
+.env
+.env.*
+!.env.example

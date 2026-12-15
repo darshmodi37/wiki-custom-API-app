@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/WikiBackend.Api/WikiBackend.Api.csproj" />
+    <Project Path="src/WikiBackend.Application/WikiBackend.Application.csproj" />
+    <Project Path="src/WikiBackend.Domain/WikiBackend.Domain.csproj" />
+    <Project Path="src/WikiBackend.Infrastructure/WikiBackend.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/WikiBackend.Api.Tests/WikiBackend.Api.Tests.csproj" />
+    <Project Path="tests/WikiBackend.Application.Tests/WikiBackend.Application.Tests.csproj" />
+  </Folder>
+</Solution>
